@@ -1,0 +1,4 @@
+repository "AR Mobile POC 2025-11-27_10-49-43/AR Mobile POC@2475457910009@cloud"
+  path "/"
+    br "/main"
+    co "/main"
